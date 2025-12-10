@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Дневник Эмоций</string>
+
+    <!-- Auth -->
+    <string name="login">Вход</string>
+    <string name="sign_up">Регистрация</string>
+    <string name="email">Email</string>
+    <string name="password">Пароль</string>
+    <string name="name">Имя</string>
+    <string name="sign_in">Войти</string>
+    <string name="register">Зарегистрироваться</string>
+    <string name="no_account">Нет аккаунта?</string>
+    <string name="have_account">Уже есть аккаунт?</string>
+
+    <!-- Navigation -->
+    <string name="home">Главная</string>
+    <string name="profile">Профиль</string>
+    <string name="statistics">Статистика</string>
+    <string name="calendar">Календарь</string>
+    <string name="artifacts">Артефакты</string>
+
+    <!-- Artifact -->
+    <string name="add_artifact">Добавить артефакт</string>
+    <string name="create_artifact">Создать артефакт</string>
+    <string name="edit_artifact">Редактировать артефакт</string>
+    <string name="artifact_details">Детали артефакта</string>
+    <string name="emotion">Эмоция</string>
+    <string name="intensity">Интенсивность</string>
+    <string name="title">Название</string>
+    <string name="description">Описание</string>
+    <string name="category">Категория</string>
+    <string name="location">Местоположение</string>
+    <string name="date_time">Дата и время</string>
+    <string name="attach_image">Прикрепить изображение</string>
+
+    <!-- Statistics -->
+    <string name="today_stats">Статистика за сегодня</string>
+    <string name="total_artifacts">Всего артефактов</string>
+    <string name="positive_artifacts">Положительных</string>
+    <string name="negative_artifacts">Отрицательных</string>
+    <string name="average_intensity">Средняя интенсивность</string>
+
+    <!-- Settings -->
+    <string name="settings">Настройки</string>
+    <string name="theme">Тема</string>
+    <string name="notifications">Уведомления</string>
+    <string name="notification_time">Время уведомления</string>
+    <string name="notification_frequency">Частота уведомлений</string>
+    <string name="daily">Ежедневно</string>
+    <string name="weekly">Еженедельно</string>
+
+    <!-- Common -->
+    <string name="save">Сохранить</string>
+    <string name="cancel">Отмена</string>
+    <string name="delete">Удалить</string>
+    <string name="edit">Редактировать</string>
+    <string name="back">Назад</string>
+    <string name="logout">Выйти</string>
+    <string name="search">Поиск</string>
+    <string name="filter">Фильтр</string>
+
+    <!-- Emotions -->
+    <string name="happy">Счастье</string>
+    <string name="sad">Грусть</string>
+    <string name="angry">Злость</string>
+    <string name="anxious">Тревога</string>
+    <string name="excited">Восторг</string>
+    <string name="loved">Любовь</string>
+    <string name="grateful">Благодарность</string>
+    <string name="stressed">Стресс</string>
+    <string name="calm">Спокойствие</string>
+    <string name="confused">Растерянность</string>
+
+    <!-- Categories -->
+    <string name="photo">Фото</string>
+    <string name="event">Событие</string>
+    <string name="thought">Мысль</string>
+    <string name="note">Заметка</string>
+    <string name="object">Объект</string>
+</resources>

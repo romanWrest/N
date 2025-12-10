@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <!-- Exclude sensitive data from cloud backup -->
+        <exclude domain="sharedpref" path="user_preferences.preferences_pb" />
+        <exclude domain="database" path="emotional_diary_db" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="sharedpref" path="user_preferences.preferences_pb" />
+        <exclude domain="database" path="emotional_diary_db" />
+    </device-transfer>
+</data-extraction-rules>
